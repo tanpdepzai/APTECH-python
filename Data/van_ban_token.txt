@@ -1,0 +1,4 @@
+Xin chào các bạn! Hôm nay chúng ta cùng tìm hiểu về Xử lý ngôn ngữ tự nhiên (NLP).
+Python là một ngôn ngữ lập trình tuyệt vời cho NLP vì có nhiều thư viện mạnh mẽ như re, NLTK, và spaCy.
+Bạn có thấy Regex hơi khó nhớ lúc mới học không? Đừng lo lắng! Chỉ cần thực hành thường xuyên, bạn sẽ làm chủ được cách tìm kiếm, tách chuỗi và làm sạch dữ liệu văn bản một cách dễ dàng...
+Hãy bắt đầu bằng việc đọc file văn bản này, chuyển hết về chữ thường, loại bỏ dấu câu và đếm xem từ "python" hoặc "nlp" xuất hiện bao nhiêu lần nhé!

@@ -1,0 +1,7 @@
+HV001 | Nguyễn Văn An | 8.5 | Python
+HV002 | Trần Thị Bình | 9.0 | SQL
+HV003 | Lê Hoàng Cường | 7.5 | Python
+HV004 | Phạm Minh Dung | 6.0 | Machine Learning
+HV005 | Vũ Đức Em | 9.5 | Data Science
+HV006 | Hoàng Lan Phương | 8.0 | SQL
+HV007 | Đỗ Gia Huy | invalid_score | Python
